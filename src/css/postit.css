@@ -1,0 +1,16 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.postit-board {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.note-card {
+    padding: 50px;
+    margin: 5px;
+    background: yellow;
+}
